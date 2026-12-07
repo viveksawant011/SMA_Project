@@ -23,7 +23,7 @@ This project analyzes public discussions about **Autonomous Vehicles (AVs) and A
 ---
 
 ## 3. Repository & Submission Files
-* `SMA_Project_corrected.ipynb` — Complete, executed Jupyter/Colab notebook covering Chapters 1–5.
+* `SMA_Project.ipynb` — Complete, executed Jupyter/Colab notebook covering Chapters 1–5.
 * `av_ai_clean.csv` — Cleaned, pseudonymised dataset (`2,738` posts).
 * `av_ai_final_analyzed.csv` — Final dataset enriched with RoBERTa sentiment, DistilRoBERTa emotion, and Louvain community IDs.
 * `gold_label_150_with_llm.csv` — `150` human-annotated gold posts with predictions from VADER, TF-IDF + LR, RoBERTa, and Phi-3.5-mini-instruct.
